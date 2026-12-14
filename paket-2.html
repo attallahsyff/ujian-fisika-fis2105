@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b35"><title>Ujian Fisika Umum · Paket 2 | 90 menit</title>
+<style>
+:root{--ink:#18243c;--muted:#63708a;--paper:#f4f6fb;--white:#fff;--navy:#101b35;--blue:#355be7;--cyan:#69d5cf;--line:#e4e8f1;--green:#18885c;--red:#d94747;--shadow:0 12px 40px #14224912}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}.hero{background:radial-gradient(ellipse at 85% 8%,#355be74a,transparent 35%),var(--navy);color:white;padding:38px max(22px,calc((100% - 1160px)/2)) 44px}.brand{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#aebce0;font-weight:750}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.07;letter-spacing:-.045em;margin:18px 0 12px;max-width:730px}.hero p{color:#c1cbe2;max-width:630px;margin:0}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{border:1px solid #ffffff30;border-radius:99px;padding:6px 12px;font-size:12px;color:#e2e8f6}.wrap{max-width:1160px;padding:26px 20px 74px;margin:auto}.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:-4px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.card h2,.card h3{margin:0 0 9px;letter-spacing:-.02em}.muted{color:var(--muted)}.materials{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.material{border:1px solid var(--line);background:#fbfcff;border-radius:13px;padding:13px}.material strong{display:block;font-size:13px;margin-bottom:4px}.material p{font-size:12px;color:var(--muted);margin:0}.source{font-size:11px;color:#74809a;margin-top:7px}.rules{padding-left:20px;margin:8px 0;color:var(--muted)}.rules li{padding:3px 0}.startrow{display:flex;align-items:center;gap:10px;margin-top:17px;flex-wrap:wrap}.field{border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:230px;color:var(--ink);background:white}.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:750}.primary{background:var(--blue);color:white}.primary:hover{background:#294bd0}.secondary{background:#edf1ff;color:#294bd0}.quiet{background:#f0f2f7;color:var(--ink)}.danger{background:#fff0ef;color:#a93232}.btn:disabled{opacity:.45;cursor:not-allowed}.exam{display:none}.examtop{position:sticky;top:0;z-index:4;background:#f4f6fbeF;backdrop-filter:blur(14px);padding:10px 0;margin-bottom:17px}.examtopin{max-width:1160px;padding:0 20px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.timer{font-variant-numeric:tabular-nums;font-size:22px;font-weight:850;letter-spacing:.03em;color:#152344;background:white;border:1px solid var(--line);padding:8px 14px;border-radius:12px}.timer.urgent{color:var(--red);border-color:#f3b8b8}.progress{font-size:13px;color:var(--muted)}.examgrid{display:grid;grid-template-columns:245px 1fr;gap:18px}.side{position:sticky;top:78px;align-self:start}.navgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}.navq{border:1px solid var(--line);background:white;color:var(--muted);border-radius:8px;padding:6px 0;font-size:12px}.navq.current{background:var(--blue);color:white;border-color:var(--blue)}.navq.answered{border-color:#a8b8fc;color:#294bd0;background:#f0f3ff}.sectionlabel{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin:16px 0 7px}.qcard{padding:25px}.qmeta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;font-weight:700}.qtext{font-size:20px;line-height:1.42;letter-spacing:-.025em;margin:16px 0 20px}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:12px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;transition:.15s}.option:hover{border-color:#9aacfb;background:#fafbff}.option.selected{border-color:var(--blue);background:#f1f4ff;box-shadow:0 0 0 2px #355be711}.option input{accent-color:var(--blue);margin-top:4px}.letter{font-weight:800;color:var(--blue);min-width:20px}.qactions{display:flex;justify-content:space-between;margin-top:22px;gap:10px}.callout{font-size:12px;color:var(--muted);margin-top:16px}.resulthead{background:linear-gradient(120deg,#101b35,#243e79);border-radius:18px;color:white;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.score{font-size:42px;line-height:1;font-weight:900}.resulthead p{color:#d0daf2;margin:7px 0 0}.reviewlist{display:grid;gap:12px;margin-top:18px}.review{background:white;border:1px solid var(--line);border-radius:15px;padding:18px}.review h3{font-size:15px;margin:0 0 9px}.badge{font-size:11px;font-weight:800;border-radius:99px;padding:4px 8px;background:#edf0f6;color:#54617b}.badge.ok{background:#e7f7ef;color:#14784d}.badge.no{background:#fff0ef;color:#ad3838}.answer{font-size:13px;color:var(--muted);margin:5px 0}.explain{border-left:3px solid var(--cyan);padding:8px 12px;background:#f1fbfa;border-radius:0 9px 9px 0;margin-top:10px;font-size:13px}.hidden{display:none!important}.footer{text-align:center;color:#8b95a9;font-size:12px;margin-top:25px}@media(max-width:800px){.intro-grid{grid-template-columns:1fr}.materials{grid-template-columns:repeat(2,1fr)}.examgrid{grid-template-columns:1fr}.side{position:static}.navgrid{grid-template-columns:repeat(10,1fr)}.qtext{font-size:18px}.examtopin{padding:0 12px}.wrap{padding-inline:12px}}@media(max-width:460px){.materials{grid-template-columns:1fr}.navgrid{grid-template-columns:repeat(6,1fr)}.timer{font-size:18px}.qcard{padding:18px}.hero{padding:30px 18px 40px}}
+</style></head>
+<body>
+<header class="hero"><div class="brand">FIS 2105 · Paket Ujian 2</div><h1>Ujian Fisika,<br>paket soal kedua.</h1><p>Paket kedua dengan soal-soal baru dari pertemuan 9–14. Kerjakan dengan tenang; pembahasan lebih terperinci dan sumber pertemuan tersedia setelah ujian dikumpulkan.</p><div class="chips"><span class="chip">⏱ 90 menit</span><span class="chip">30 benar atau salah</span><span class="chip">30 pilihan ganda</span><span class="chip">5 soal hitungan sederhana</span></div></header>
+<main class="wrap">
+<section id="welcome"><div class="intro-grid"><div class="card"><h2>Ruang belajar</h2><p class="muted">Ringkasan berikut merangkum enam topik dari materi kuliah yang diberikan.</p><div class="materials">
+<article class="material"><strong>01 · Kemagnetan</strong><p>Magnet memiliki kutub utara dan selatan. Arus listrik menimbulkan medan magnet; perubahan fluks magnet menimbulkan GGL induksi. Gaya magnet pada muatan bergerak tegak lurus v dan B.</p><div class="source">Materi Pekan 9</div></article>
+<article class="material"><strong>02 · Gelombang elektromagnetik</strong><p>Medan E dan B berosilasi saling tegak lurus serta tegak lurus arah rambat. Di vakum berlaku c = λf. Spektrumnya mencakup radio hingga gamma.</p><div class="source">Materi Pekan 10</div></article>
+<article class="material"><strong>03 · Mekanika kuantum</strong><p>Energi pada skala atom dapat terkuantisasi. Cahaya membawa energi foton E = hf; efek fotolistrik terjadi saat energi foton cukup untuk melepaskan elektron dari logam.</p><div class="source">Materi Pekan 11</div></article>
+<article class="material"><strong>04 · Atom dan molekul</strong><p>Elektron menempati tingkat energi tertentu. Perpindahan tingkat dapat menyerap atau memancarkan foton. Bilangan kuantum dan prinsip Pauli membantu menjelaskan konfigurasi elektron.</p><div class="source">Materi Pekan 12</div></article>
+<article class="material"><strong>05 · Teori relativitas</strong><p>Kelajuan cahaya di vakum sama bagi semua pengamat inersial. Pada kecepatan tinggi, waktu terukur dapat memuai dan panjang searah gerak dapat menyusut.</p><div class="source">Materi Pekan 13</div></article>
+<article class="material"><strong>06 · Bumi dan antariksa</strong><p>Bintang adalah bola gas yang memancarkan energi, terutama dari fusi di intinya. Matahari memiliki fotosfer, kromosfer, korona, dan menghasilkan angin matahari.</p><div class="source">Materi Pekan 14</div></article>
+</div></div><div class="card"><h2>Petunjuk ujian</h2><ul class="rules"><li>Waktu tersedia 1 jam 30 menit dan hitung mundur dimulai saat ujian dibuka.</li><li>Jawab 30 soal benar/salah, lalu 30 soal pilihan ganda (A–D).</li><li>Benar/salah bernilai 1,5 poin per soal; pilihan ganda 2 poin per soal.</li><li>Jawaban dapat diubah sebelum dikumpulkan. Ujian terkirim otomatis saat waktu habis.</li><li>Nilai dan pembahasan tampil setelah pengumpulan. Skor hanya dihitung di perangkat peserta dan tidak masuk rekap pengajar.</li></ul><div class="startrow"><input id="studentName" class="field" placeholder="Nama peserta (opsional)" aria-label="Nama peserta"><button id="startBtn" class="btn primary">Mulai ujian →</button></div><p class="callout">Versi GitHub Pages bersifat statis: kode jawaban dapat diperiksa oleh pengunjung. Sumber materi: enam berkas PDF FIS2105 Pekan 9–14.<br><a href="index.html">← Kembali ke Paket Ujian 1</a></p></div></div></section>
+<section id="exam" class="exam"><div class="examtop"><div class="examtopin"><div><strong>Ujian Fisika Umum · Paket 2</strong><div class="progress" id="progressText">Soal 1 dari 60</div></div><div class="timer" id="timer" aria-live="polite">90:00</div></div></div><div class="examgrid"><aside class="card side"><strong>Navigasi soal</strong><p class="callout">Biru = dijawab · isi penuh = sedang dibuka</p><div class="sectionlabel">Benar atau salah</div><div class="navgrid" id="tfNav"></div><div class="sectionlabel">Pilihan ganda</div><div class="navgrid" id="mcNav"></div><button id="submitBtn" class="btn primary" style="width:100%;margin-top:18px">Kumpulkan ujian</button><p id="answeredCount" class="callout"></p></aside><div class="card qcard"><div class="qmeta"><span id="qType">BENAR ATAU SALAH</span><span id="qNumber">SOAL 01</span></div><div id="qText" class="qtext"></div><div id="options" class="options"></div><div class="qactions"><button id="prevBtn" class="btn quiet">← Sebelumnya</button><button id="nextBtn" class="btn secondary">Berikutnya →</button></div></div></div></section>
+<section id="results" class="hidden"><div class="resulthead"><div><div class="brand">Ujian selesai</div><h2 id="resultTitle" style="margin:9px 0 2px">Hasil ujian</h2><p id="resultSub"></p></div><div><div id="score" class="score">0/105</div><div style="color:#d0daf2;font-size:12px;margin-top:6px">Poin berbobot · nilai /100</div></div></div><div class="card" style="margin-top:16px"><h2>Sesi pembahasan</h2><p class="muted">Kunci jawaban dan penjelasan sederhana untuk setiap soal. Gunakan ini untuk melihat kembali konsep yang perlu diperkuat.</p><div class="startrow"><button id="allBtn" class="btn secondary">Tampilkan semua</button><button id="wrongBtn" class="btn quiet">Hanya yang keliru</button><button id="restartBtn" class="btn quiet">Ulangi ujian</button></div></div><div id="reviewList" class="reviewlist"></div></section>
+<div class="footer">Fisika Umum · Paket 2 · FIS 2105</div></main>
+<script>
+const questions=[
+  {
+    "t": "Setiap magnet, termasuk potongan magnet yang dibelah, tetap mempunyai kutub utara dan selatan.",
+    "a": "Benar",
+    "e": "Pemotongan magnet tidak menghasilkan kutub tunggal. Tiap potongan membentuk magnet baru dengan pasangan kutub utara dan selatan karena susunan domain di dalam bahan tetap menghasilkan dua kutub.",
+    "m": 9
+  },
+  {
+    "t": "Pada bahan paramagnetik, momen magnet atomik tiap atom harus nol.",
+    "a": "Salah",
+    "e": "Atom paramagnetik memiliki momen magnetik yang tidak nol. Tanpa medan luar, arah atom yang acak membuat resultan keseluruhan hampir nol; medan luar menyelaraskan sebagian momen sehingga bahan tertarik lemah.",
+    "m": 9
+  },
+  {
+    "t": "Fluks magnetik melalui bidang paling besar ketika medan magnet sejajar dengan garis normal bidang.",
+    "a": "Benar",
+    "e": "Fluks diberikan oleh Φ = BA cos θ, dengan θ sudut antara B dan garis normal bidang. Saat θ = 0°, cos θ = 1, sehingga fluks maksimum.",
+    "m": 9
+  },
+  {
+    "t": "Mengubah luas loop kawat dalam medan magnet seragam dapat mengubah fluks yang menembus loop.",
+    "a": "Benar",
+    "e": "Fluks bergantung pada kuat medan, luas bidang, serta orientasi bidang terhadap medan. Karena itu, luas yang berubah dapat mengubah fluks walaupun besar medan tetap.",
+    "m": 9
+  },
+  {
+    "t": "Tanda minus pada hukum Faraday menunjukkan bahwa GGL induksi menentang perubahan fluks yang menyebabkannya.",
+    "a": "Benar",
+    "e": "Tanda minus merangkum hukum Lenz. Arus induksi menghasilkan medan yang menentang perubahan fluks, sehingga arah arus bergantung pada apakah fluks sedang bertambah atau berkurang.",
+    "m": 9
+  },
+  {
+    "t": "Gelombang elektromagnetik dapat merambat tanpa medium karena medan listrik dan medan magnet yang berubah saling membangkitkan.",
+    "a": "Benar",
+    "e": "Gelombang elektromagnetik tidak memerlukan udara atau bahan sebagai pembawa getaran. Medan listrik dan magnet yang berubah dapat merambat melalui ruang hampa sebagai gelombang.",
+    "m": 10
+  },
+  {
+    "t": "Dalam gelombang elektromagnetik transversal, medan listrik sejajar dengan medan magnet.",
+    "a": "Salah",
+    "e": "Arah medan listrik dan medan magnet saling tegak lurus. Keduanya juga tegak lurus terhadap arah rambat, karakteristik gelombang transversal.",
+    "m": 10
+  },
+  {
+    "t": "Jika frekuensi gelombang elektromagnetik di ruang hampa menjadi dua kali, panjang gelombangnya juga menjadi dua kali.",
+    "a": "Salah",
+    "e": "Di vakum c = λf dan nilai c tetap. Jadi saat f menjadi dua kali, λ harus menjadi setengah agar hasil perkalian tetap sama.",
+    "m": 10
+  },
+  {
+    "t": "Cahaya tampak hanyalah bagian kecil dari seluruh spektrum elektromagnetik.",
+    "a": "Benar",
+    "e": "Spektrum elektromagnetik juga mencakup radio, mikro, inframerah, ultraviolet, sinar-X, dan gamma. Mata manusia hanya mendeteksi rentang cahaya tampak.",
+    "m": 10
+  },
+  {
+    "t": "Gelombang elektromagnetik dapat mengalami polarisasi, yang menunjukkan sifat transversal gelombang tersebut.",
+    "a": "Benar",
+    "e": "Polarisasi membatasi orientasi getaran medan pada arah tertentu. Gelombang longitudinal tidak dapat dipolarisasi dengan cara yang sama, sehingga polarisasi menjadi bukti sifat transversal.",
+    "m": 10
+  },
+  {
+    "t": "Dalam efek fotolistrik, satu elektron menerima energi dari satu foton ketika foton diserap.",
+    "a": "Benar",
+    "e": "Model foton menjelaskan bahwa energi datang dalam paket hf. Satu foton yang diserap menyerahkan energinya kepada elektron; sebagian energi dipakai untuk keluar dari permukaan logam.",
+    "m": 11
+  },
+  {
+    "t": "Apabila frekuensi cahaya di bawah frekuensi ambang, meningkatkan intensitasnya saja dapat melepaskan elektron dari logam.",
+    "a": "Salah",
+    "e": "Intensitas yang lebih besar berarti lebih banyak foton, tetapi tiap foton tetap memiliki energi hf yang terlalu kecil. Elektron baru dapat keluar jika frekuensi foton mencapai ambang yang ditentukan fungsi kerja.",
+    "m": 11
+  },
+  {
+    "t": "Panjang gelombang de Broglie partikel bertambah ketika momentumnya bertambah.",
+    "a": "Salah",
+    "e": "Hubungannya λ = h/p. Karena h tetap, momentum yang lebih besar menghasilkan panjang gelombang de Broglie yang lebih kecil.",
+    "m": 11
+  },
+  {
+    "t": "Prinsip ketidakpastian menyatakan bahwa posisi dan momentum partikel tidak dapat diketahui serentak dengan ketelitian tak terbatas.",
+    "a": "Benar",
+    "e": "Ketidakpastian posisi yang makin kecil berpasangan dengan ketidakpastian momentum yang makin besar. Ini merupakan sifat dasar pengukuran kuantum, bukan sekadar kekurangan alat ukur.",
+    "m": 11
+  },
+  {
+    "t": "Radiasi benda hitam membantu Planck memperkenalkan gagasan bahwa energi radiasi dipertukarkan dalam nilai-nilai diskret.",
+    "a": "Benar",
+    "e": "Model klasik tidak menjelaskan spektrum benda hitam pada semua frekuensi. Planck memperoleh kecocokan dengan menganggap energi osilator hanya dapat berubah dalam paket kuanta.",
+    "m": 11
+  },
+  {
+    "t": "Percobaan hamburan Rutherford menunjukkan bahwa sebagian besar volume atom berisi inti yang padat.",
+    "a": "Salah",
+    "e": "Kebanyakan partikel alfa melewati foil tipis hampir tanpa dibelokkan, sehingga sebagian besar volume atom adalah ruang kosong. Pembelokan besar yang jarang terjadi menunjukkan adanya inti kecil dan padat.",
+    "m": 12
+  },
+  {
+    "t": "Dalam model Bohr, atom menyerap foton ketika elektronnya berpindah ke tingkat energi yang lebih tinggi.",
+    "a": "Benar",
+    "e": "Elektron memerlukan tambahan energi untuk naik ke tingkat yang lebih tinggi. Energi itu dapat diserap sebagai foton yang besarnya sama dengan selisih tingkat energi.",
+    "m": 12
+  },
+  {
+    "t": "Cahaya yang dipancarkan oleh unsur tertentu dapat membentuk pola garis spektrum yang khas bagi unsur itu.",
+    "a": "Benar",
+    "e": "Tingkat energi elektron berbeda pada tiap unsur. Perpindahan di antara tingkat-tingkat tersebut menghasilkan foton dengan energi tertentu, sehingga pola garis spektrumnya khas.",
+    "m": 12
+  },
+  {
+    "t": "Orbit elektron klasik yang dipercepat mengelilingi inti seharusnya memancarkan gelombang elektromagnetik menurut teori klasik.",
+    "a": "Benar",
+    "e": "Muatan yang dipercepat memancarkan radiasi dan kehilangan energi. Karena itu model orbit klasik tidak mampu menjelaskan atom yang stabil, salah satu alasan perlunya model kuantum.",
+    "m": 12
+  },
+  {
+    "t": "Dua elektron dalam satu atom boleh mempunyai keempat bilangan kuantum yang identik jika berada pada orbital berbeda.",
+    "a": "Salah",
+    "e": "Prinsip eksklusi Pauli melarang dua elektron dalam atom mempunyai keempat bilangan kuantum yang sama. Orbital berbeda biasanya dibedakan oleh setidaknya satu bilangan kuantum.",
+    "m": 12
+  },
+  {
+    "t": "Eksperimen Michelson–Morley menemukan pergeseran yang diharapkan jika Bumi bergerak melalui eter.",
+    "a": "Salah",
+    "e": "Hasilnya tidak menunjukkan pergeseran frinji yang diprediksi oleh model eter klasik. Hasil nol ini menjadi salah satu latar penting bagi perkembangan gagasan relativitas khusus.",
+    "m": 13
+  },
+  {
+    "t": "Semua pengamat inersial dapat merumuskan hukum fisika dalam bentuk yang sama.",
+    "a": "Benar",
+    "e": "Ini adalah prinsip relativitas khusus. Tidak ada kerangka inersial yang diistimewakan untuk menyatakan hukum fisika.",
+    "m": 13
+  },
+  {
+    "t": "Dua kejadian yang berlangsung di tempat yang sama pada kerangka benda mempunyai selang waktu patut pada kerangka tersebut.",
+    "a": "Benar",
+    "e": "Waktu patut diukur pada kerangka tempat kedua kejadian terjadi di lokasi yang sama. Pengamat yang melihat kerangka itu bergerak akan mengukur selang yang lebih panjang akibat dilatasi waktu.",
+    "m": 13
+  },
+  {
+    "t": "Pengerutan panjang relativistik berlaku pada dimensi yang tegak lurus terhadap arah gerak relatif.",
+    "a": "Salah",
+    "e": "Panjang yang terukur menyusut pada arah sejajar dengan gerak relatif benda dan pengamat. Dimensi tegak lurus arah gerak tidak mengalami pengerutan dalam model relativitas khusus.",
+    "m": 13
+  },
+  {
+    "t": "Efek Doppler relativistik dapat membuat cahaya sumber yang menjauh tampak bergeser ke frekuensi lebih rendah.",
+    "a": "Benar",
+    "e": "Saat sumber menjauh, panjang gelombang yang teramati bertambah dan frekuensi berkurang. Pergeseran ke arah merah ini disebut redshift.",
+    "m": 13
+  },
+  {
+    "t": "Bintang pada umumnya merupakan bola gas yang terutama tersusun atas hidrogen dan helium.",
+    "a": "Benar",
+    "e": "Materi bintang terikat oleh gravitasi dan sebagian besarnya berupa hidrogen serta helium. Bintang memancarkan radiasi elektromagnetik dari energi yang dihasilkan di bagian dalamnya.",
+    "m": 14
+  },
+  {
+    "t": "Semua energi Matahari dihasilkan oleh pembakaran kimia pada fotosfer.",
+    "a": "Salah",
+    "e": "Sumber energi utama Matahari adalah fusi nuklir yang berlangsung di inti. Fotosfer adalah lapisan luar tipis yang memancarkan sebagian besar cahaya tampak yang kita lihat.",
+    "m": 14
+  },
+  {
+    "t": "Kromosfer dan korona dapat terlihat lebih jelas ketika gerhana Matahari total.",
+    "a": "Benar",
+    "e": "Cahaya fotosfer biasanya sangat terang dan menutupi lapisan luar yang lebih redup. Saat fotosfer tertutup Bulan, kromosfer dan korona lebih mudah diamati.",
+    "m": 14
+  },
+  {
+    "t": "Angin matahari membawa partikel bermuatan yang dapat memengaruhi medan magnet planet.",
+    "a": "Benar",
+    "e": "Angin matahari terutama terdiri atas ion hidrogen dan helium. Karena bermuatan, alirannya berinteraksi dengan medan magnet planet dan dapat membentuk gangguan di ruang sekitar planet.",
+    "m": 14
+  },
+  {
+    "t": "Astronom dapat menentukan sifat bintang jauh terutama dengan mengambil sampel batuan dari permukaannya.",
+    "a": "Salah",
+    "e": "Bintang sangat jauh, sehingga sumber data utamanya adalah radiasi elektromagnetik yang sampai ke teleskop. Panjang gelombang dan intensitas radiasi memberi informasi tentang objek tersebut.",
+    "m": 14
+  },
+  {
+    "t": "Bahan yang tertarik lemah oleh magnet karena momen atomiknya cenderung sejajar dengan medan luar disebut …",
+    "o": [
+      "diamagnetik",
+      "paramagnetik",
+      "isolator",
+      "superkonduktor"
+    ],
+    "a": "B",
+    "e": "Paramagnetik memiliki momen atomik yang tidak nol dan medan luar cenderung menyelaraskannya. Penjajaran parsial menghasilkan tarikan lemah, berbeda dari feromagnetik yang dapat tertarik kuat.",
+    "m": 9
+  },
+  {
+    "t": "Fluks awal pada kumparan adalah 0,20 Wb dan kemudian turun menjadi 0,05 Wb dalam 0,5 s. Berapakah besar GGL induksi rata-rata pada satu lilitan?",
+    "o": [
+      "0,075 V",
+      "0,30 V",
+      "0,40 V",
+      "2,0 V"
+    ],
+    "a": "B",
+    "e": "Besar GGL satu lilitan adalah |ΔΦ|/Δt. Perubahan fluksnya 0,15 Wb selama 0,5 s, jadi 0,15/0,5 = 0,30 Wb/s = 0,30 V. Tanda arah ditentukan hukum Lenz; pilihan meminta besarannya.",
+    "m": 9
+  },
+  {
+    "t": "Satuan SI untuk medan magnet B adalah …",
+    "o": [
+      "Tesla, setara N/(A·m)",
+      "Weber per sekon kuadrat",
+      "Ampere per meter kuadrat",
+      "Joule per coulomb"
+    ],
+    "a": "A",
+    "e": "Dari gaya magnet pada kawat F = ILB saat tegak lurus, satuan B = N/(A·m), yang disebut tesla. Ini membedakan B dari medan H yang satuannya A/m.",
+    "m": 9
+  },
+  {
+    "t": "Saat magnet digerakkan mendekati sebuah kumparan, arus induksi muncul karena …",
+    "o": [
+      "hambatan kawat hilang",
+      "fluks magnet yang menembus kumparan berubah",
+      "kutub magnet berubah menjadi muatan",
+      "kawat memancarkan elektron baru"
+    ],
+    "a": "B",
+    "e": "Gerak relatif magnet dan kumparan mengubah kuat medan yang menembus loop, sehingga fluksnya berubah. Menurut hukum Faraday perubahan fluks menimbulkan GGL, yang dapat menggerakkan arus bila rangkaian tertutup.",
+    "m": 9
+  },
+  {
+    "t": "Sebuah kawat panjang berarus 3 A berada tegak lurus medan magnet 0,50 T. Jika panjang kawat dalam medan 0,20 m, gaya magnetnya adalah …",
+    "o": [
+      "0,03 N",
+      "0,10 N",
+      "0,30 N",
+      "3,0 N"
+    ],
+    "a": "C",
+    "e": "Gunakan F = ILB sin θ. Karena kawat tegak lurus medan, sin 90° = 1; F = 3 × 0,20 × 0,50 = 0,30 N.",
+    "m": 9
+  },
+  {
+    "t": "Gelombang elektromagnetik dengan panjang gelombang paling besar pada pilihan berikut adalah …",
+    "o": [
+      "sinar-X",
+      "cahaya ultraviolet",
+      "gelombang radio",
+      "cahaya tampak"
+    ],
+    "a": "C",
+    "e": "Urutan panjang gelombang dari besar ke kecil dimulai dari radio, mikro, inframerah, tampak, ultraviolet, sinar-X, lalu gamma. Maka gelombang radio pada pilihan mempunyai panjang gelombang terbesar.",
+    "m": 10
+  },
+  {
+    "t": "Gelombang elektromagnetik berfrekuensi 15 MHz merambat di vakum. Dengan c = 3 × 10⁸ m/s, panjang gelombangnya adalah …",
+    "o": [
+      "2 m",
+      "20 m",
+      "200 m",
+      "0,02 m"
+    ],
+    "a": "B",
+    "e": "Ubah frekuensi: 15 MHz = 15 × 10⁶ Hz. Dari c = λf, λ = c/f = 3 × 10⁸/(15 × 10⁶) = 20 m.",
+    "m": 10
+  },
+  {
+    "t": "Bagaimana arah energi yang dibawa gelombang elektromagnetik dibandingkan medan listrik E dan medan magnet B?",
+    "o": [
+      "sejajar E dan B sekaligus",
+      "searah E saja",
+      "searah B saja",
+      "tegak lurus keduanya dan mengikuti arah rambat"
+    ],
+    "a": "D",
+    "e": "Arah rambat energi ditentukan oleh arah aliran energi gelombang, yaitu tegak lurus pada E dan B dan mengikuti arah propagasi. Karena medan saling tegak lurus, ketiganya membentuk triad arah.",
+    "m": 10
+  },
+  {
+    "t": "Gelombang yang umum digunakan untuk komunikasi serat optik adalah …",
+    "o": [
+      "gelombang bunyi",
+      "cahaya",
+      "gelombang gravitasi",
+      "arus partikel alfa"
+    ],
+    "a": "B",
+    "e": "Serat optik memandu cahaya melalui material transparan. Pemantulan internal menjaga cahaya tetap di dalam serat sehingga informasi dapat dikirim melalui pulsa cahaya.",
+    "m": 10
+  },
+  {
+    "t": "Sebuah gelombang elektromagnetik memiliki panjang gelombang 3 m di vakum. Frekuensinya kira-kira …",
+    "o": [
+      "1 × 10⁷ Hz",
+      "1 × 10⁸ Hz",
+      "9 × 10⁸ Hz",
+      "9 × 10¹⁶ Hz"
+    ],
+    "a": "B",
+    "e": "Frekuensi f = c/λ. Dengan c = 3 × 10⁸ m/s dan λ = 3 m, diperoleh f = 1 × 10⁸ Hz. Satuan meter per sekon dibagi meter menjadi sekon⁻¹ atau hertz.",
+    "m": 10
+  },
+  {
+    "t": "Apa yang terjadi pada intensitas cahaya jika jumlah foton yang tiba tiap detik pada luas yang sama bertambah, sedangkan frekuensi tetap?",
+    "o": [
+      "intensitas cenderung meningkat",
+      "intensitas selalu menjadi nol",
+      "frekuensi otomatis berubah",
+      "panjang gelombang menjadi nol"
+    ],
+    "a": "A",
+    "e": "Dengan frekuensi tetap, energi tiap foton hf tetap. Lebih banyak foton per detik berarti lebih banyak energi datang tiap detik per luas, sehingga intensitas meningkat.",
+    "m": 11
+  },
+  {
+    "t": "Foton manakah yang memiliki energi terbesar?",
+    "o": [
+      "f = 2 × 10¹⁴ Hz",
+      "f = 4 × 10¹⁴ Hz",
+      "f = 8 × 10¹⁴ Hz",
+      "semua sama"
+    ],
+    "a": "C",
+    "e": "Energi foton E = hf, sehingga pada nilai h yang sama energi meningkat sebanding frekuensi. Frekuensi 8 × 10¹⁴ Hz paling besar di antara pilihan.",
+    "m": 11
+  },
+  {
+    "t": "Efek Compton mendukung gambaran cahaya sebagai partikel karena eksperimen menunjukkan …",
+    "o": [
+      "foton dapat bertumbukan dengan elektron dan berubah panjang gelombangnya",
+      "cahaya hanya merambat sebagai bunyi",
+      "elektron tidak memiliki momentum",
+      "panjang gelombang cahaya tidak pernah berubah"
+    ],
+    "a": "A",
+    "e": "Dalam efek Compton, foton menumbuk elektron dan menyerahkan sebagian energi serta momentumnya. Foton hambur memiliki panjang gelombang berbeda; perubahan ini dapat dijelaskan dengan konservasi energi dan momentum seperti tumbukan partikel.",
+    "m": 11
+  },
+  {
+    "t": "Pada analogi tali dalam pembahasan ketidakpastian Heisenberg, menentukan posisi gangguan dengan makin teliti umumnya membuat ketidakpastian …",
+    "o": [
+      "posisi dan kecepatan sama-sama nol",
+      "kecepatan bertambah tidak tentu",
+      "energi total menjadi negatif",
+      "massa partikel menjadi nol"
+    ],
+    "a": "B",
+    "e": "Lokalisasi yang lebih tajam memerlukan gabungan panjang gelombang yang lebih luas. Rentang momentum menjadi lebih lebar, sehingga ketidakpastian momentum atau kecepatan meningkat.",
+    "m": 11
+  },
+  {
+    "t": "Sebuah foton mempunyai frekuensi 6 × 10¹⁴ Hz. Dengan h = 6,63 × 10⁻³⁴ J·s, energi foton kira-kira …",
+    "o": [
+      "3,98 × 10⁻¹⁹ J",
+      "1,11 × 10⁻²⁰ J",
+      "3,98 × 10⁻⁴⁸ J",
+      "9,95 × 10²⁰ J"
+    ],
+    "a": "A",
+    "e": "Gunakan E = hf. Perkalian 6,63 × 10⁻³⁴ dengan 6 × 10¹⁴ memberi 39,78 × 10⁻²⁰ J, sama dengan 3,978 × 10⁻¹⁹ J. Pembulatan tiga angka penting menghasilkan 3,98 × 10⁻¹⁹ J.",
+    "m": 11
+  },
+  {
+    "t": "Kesimpulan utama dari percobaan hamburan Rutherford terhadap foil tipis adalah …",
+    "o": [
+      "muatan positif tersebar merata di seluruh atom",
+      "sebagian besar atom merupakan ruang kosong dengan inti kecil dan padat",
+      "elektron berada di dalam inti",
+      "atom tidak memiliki partikel bermuatan"
+    ],
+    "a": "B",
+    "e": "Sebagian besar partikel alfa menembus foil tanpa pembelokan, menandakan ruang kosong mendominasi. Sedikit partikel dibelokkan besar, yang menunjukkan muatan positif dan sebagian besar massa terkumpul dalam inti kecil.",
+    "m": 12
+  },
+  {
+    "t": "Atom memancarkan foton ketika elektronnya berpindah …",
+    "o": [
+      "dari tingkat energi lebih rendah ke tingkat lebih tinggi",
+      "dari tingkat energi lebih tinggi ke tingkat lebih rendah",
+      "tanpa perubahan energi",
+      "dari inti ke luar atom"
+    ],
+    "a": "B",
+    "e": "Elektron di tingkat tinggi memiliki energi lebih besar. Saat turun, selisih energi dilepaskan sebagai foton dengan E = hf. Jika elektron naik tingkat, atom justru harus menyerap energi.",
+    "m": 12
+  },
+  {
+    "t": "Mengapa spektrum atom hidrogen berupa garis, bukan semua panjang gelombang secara kontinu?",
+    "o": [
+      "tingkat energi elektron tertentu dan diskret",
+      "inti hidrogen tidak bermuatan",
+      "semua foton mempunyai energi sama",
+      "atom selalu bergerak diam"
+    ],
+    "a": "A",
+    "e": "Energi elektron atom hanya dapat bernilai tertentu. Transisi antara dua tingkat menghasilkan selisih energi tertentu, sehingga hanya frekuensi atau panjang gelombang tertentu yang dipancarkan dan tampak sebagai garis.",
+    "m": 12
+  },
+  {
+    "t": "Dalam mekanika kuantum, bilangan kuantum utama n terutama menunjukkan …",
+    "o": [
+      "jenis inti atom",
+      "kulit atau tingkat energi utama elektron",
+      "jumlah proton dalam molekul",
+      "arah medan magnet B di ruang"
+    ],
+    "a": "B",
+    "e": "Bilangan kuantum utama n melabeli kulit atau tingkat energi utama dan berkaitan dengan ukuran orbital. Nilai n berupa bilangan bulat positif, bukan besaran yang berubah kontinu.",
+    "m": 12
+  },
+  {
+    "t": "Energi sebuah transisi adalah 2 eV. Jika 1 eV = 1,6 × 10⁻¹⁹ J, energi dalam joule adalah …",
+    "o": [
+      "0,8 × 10⁻¹⁹ J",
+      "2,0 × 10⁻¹⁹ J",
+      "3,2 × 10⁻¹⁹ J",
+      "3,2 × 10¹⁹ J"
+    ],
+    "a": "C",
+    "e": "Kalikan nilai energi dengan konversi satuan: 2 eV × 1,6 × 10⁻¹⁹ J/eV = 3,2 × 10⁻¹⁹ J. Satuan eV saling menghilangkan dan tersisa joule.",
+    "m": 12
+  },
+  {
+    "t": "Dua kerangka acuan yang bergerak dengan kecepatan tetap relatif satu sama lain disebut …",
+    "o": [
+      "kerangka inersial",
+      "kerangka termal",
+      "kerangka gelombang",
+      "kerangka diam mutlak"
+    ],
+    "a": "A",
+    "e": "Kerangka inersial tidak mengalami percepatan. Prinsip relativitas khusus menyatakan hukum fisika berbentuk sama di semua kerangka inersial.",
+    "m": 13
+  },
+  {
+    "t": "Percobaan Michelson–Morley yang tidak menemukan pergeseran frinji yang diperkirakan membantu menunjukkan bahwa …",
+    "o": [
+      "model eter klasik tidak sesuai hasil pengamatan",
+      "cahaya perlu udara untuk merambat",
+      "Bumi selalu diam di alam semesta",
+      "cahaya tampak tidak dapat berinterferensi"
+    ],
+    "a": "A",
+    "e": "Jika Bumi bergerak melalui eter seperti model klasik, waktu tempuh cahaya pada dua arah seharusnya berbeda dan pola interferensi bergeser. Pergeseran yang diharapkan tidak teramati, sehingga model tersebut perlu ditinggalkan.",
+    "m": 13
+  },
+  {
+    "t": "Sebuah benda memiliki waktu patut 4,0 s dan bergerak dengan v = 0,80c. Selang waktu yang terukur pengamat adalah Δt = Δt₀/√(1−v²/c²). Hasilnya kira-kira …",
+    "o": [
+      "2,4 s",
+      "4,0 s",
+      "6,7 s",
+      "8,0 s"
+    ],
+    "a": "C",
+    "e": "Hitung faktor γ = 1/√(1−0,80²) = 1/√0,36 = 1/0,60 = 1,67. Maka Δt = γΔt₀ = 1,67 × 4,0 s ≈ 6,7 s. Karena itu, pilihan C benar.",
+    "m": 13
+  },
+  {
+    "t": "Jika sebuah galaksi menjauh dari pengamat, garis spektrumnya cenderung mengalami …",
+    "o": [
+      "blue shift menuju frekuensi lebih tinggi",
+      "redshift menuju panjang gelombang lebih panjang",
+      "perubahan menjadi gelombang bunyi",
+      "hilangnya seluruh radiasi"
+    ],
+    "a": "B",
+    "e": "Gerak menjauh meregangkan gelombang yang diterima. Panjang gelombang bertambah dan frekuensi turun, sehingga garis spektrum bergeser ke arah merah (redshift).",
+    "m": 13
+  },
+  {
+    "t": "GPS memerlukan koreksi relativistik terutama karena …",
+    "o": [
+      "satelit dan penerima berada dalam kondisi gerak serta gravitasi yang berbeda",
+      "sinyal GPS berupa suara yang terlalu lambat",
+      "gravitasi menghilangkan frekuensi radio",
+      "jam satelit tidak memiliki osilator"
+    ],
+    "a": "A",
+    "e": "Jam satelit bergerak relatif terhadap jam di permukaan dan berada pada potensial gravitasi berbeda. Efek relativitas mengubah laju waktu terukur; koreksi diperlukan agar penentuan waktu dan posisi tetap akurat.",
+    "m": 13
+  },
+  {
+    "t": "Energi Matahari terutama berasal dari …",
+    "o": [
+      "reaksi kimia pada fotosfer",
+      "fusi inti hidrogen di bagian pusat",
+      "pembakaran oksigen di korona",
+      "gesekan Matahari dengan planet"
+    ],
+    "a": "B",
+    "e": "Di inti yang sangat panas dan rapat, inti hidrogen bergabung melalui reaksi fusi dan menghasilkan energi. Energi tersebut kemudian berpindah ke lapisan luar dan akhirnya dipancarkan sebagai radiasi.",
+    "m": 14
+  },
+  {
+    "t": "Lapisan Matahari yang memancarkan sebagian besar cahaya tampak yang kita amati disebut …",
+    "o": [
+      "inti",
+      "kromosfer",
+      "fotosfer",
+      "korona"
+    ],
+    "a": "C",
+    "e": "Fotosfer adalah lapisan luar tipis yang tampak sebagai permukaan Matahari. Walaupun Matahari tidak memiliki permukaan padat yang tajam, lapisan inilah sumber sebagian besar cahaya tampak yang diterima mata kita.",
+    "m": 14
+  },
+  {
+    "t": "Partikel yang dihasilkan dalam reaksi fusi Matahari dan menjadi salah satu petunjuk untuk memahami proses di dalamnya adalah …",
+    "o": [
+      "neutrino",
+      "fonon",
+      "ion bunyi",
+      "partikel debu"
+    ],
+    "a": "A",
+    "e": "Reaksi fusi menghasilkan neutrino, partikel yang dapat keluar dari bagian dalam Matahari dan membawa informasi tentang proses inti. Jumlah yang terdeteksi pernah menjadi persoalan penting dalam kajian fisika Matahari dan neutrino.",
+    "m": 14
+  },
+  {
+    "t": "Pengamatan astronomi mengandalkan radiasi elektromagnetik dari bintang jauh karena …",
+    "o": [
+      "radiasi dapat membawa informasi melintasi ruang angkasa",
+      "bunyi merambat paling baik di ruang hampa",
+      "bintang dapat dikunjungi dengan mudah",
+      "cahaya tidak membawa energi"
+    ],
+    "a": "A",
+    "e": "Foton dari bintang membawa energi dan informasi tentang panjang gelombang serta intensitas sumber. Teleskop mengumpulkan radiasi tersebut untuk dianalisis; bunyi justru memerlukan medium dan tidak merambat melalui vakum antarbintang.",
+    "m": 14
+  },
+  {
+    "t": "Aliran partikel bermuatan dari Matahari yang berinteraksi dengan lingkungan magnet planet dinamakan …",
+    "o": [
+      "radiasi latar kosmik",
+      "angin matahari",
+      "gelombang pasang",
+      "ekor komet"
+    ],
+    "a": "B",
+    "e": "Angin matahari adalah aliran partikel terutama ion hidrogen dan helium yang terus meninggalkan Matahari. Karena partikel bermuatan, aliran ini memengaruhi medan magnet planet serta lingkungan antariksa di sekitarnya.",
+    "m": 14
+  }
+];
+let answers=Array(60).fill(null),index=0,seconds=5400,interval=null,submitted=false,filterWrong=false;
+const $=id=>document.getElementById(id);function buildNav(){$('tfNav').replaceChildren();$('mcNav').replaceChildren();for(let i=0;i<60;i++){let b=document.createElement('button');b.className='navq';b.textContent=i+1;b.addEventListener('click',()=>showQuestion(i));(i<30?$('tfNav'):$('mcNav')).appendChild(b)}}
+function render(){let q=questions[index],tf=index<30;$('qType').textContent=tf?'BENAR ATAU SALAH':'PILIHAN GANDA';$('qNumber').textContent='SOAL '+String(index+1).padStart(2,'0');$('qText').textContent=q.t;$('progressText').textContent=`Soal ${index+1} dari 60 · ${tf?'Benar atau salah':'Pilihan ganda'}`;$('options').replaceChildren();let opts=tf?['Benar','Salah']:q.o;opts.forEach((txt,j)=>{let val=tf?txt:String.fromCharCode(65+j),lab=document.createElement('label');lab.className='option'+(answers[index]===val?' selected':'');let radio=document.createElement('input');radio.type='radio';radio.name='answer';radio.checked=answers[index]===val;radio.addEventListener('change',()=>{answers[index]=val;render()});let letter=document.createElement('span');letter.className='letter';letter.textContent=tf?'':val+'.';let span=document.createElement('span');span.textContent=txt;lab.append(radio,letter,span);$('options').append(lab)});$('prevBtn').disabled=index===0;$('nextBtn').textContent=index===59?'Ke soal pertama ↺':'Berikutnya →';updateNav()}
+function updateNav(){document.querySelectorAll('.navq').forEach((b,i)=>{b.classList.toggle('current',i===index);b.classList.toggle('answered',answers[i]!==null)});let n=answers.filter(x=>x!==null).length;$('answeredCount').textContent=`${n}/60 soal dijawab`}
+function showQuestion(i){index=i;render();window.scrollTo({top:0,behavior:'smooth'})}function formatTime(){let m=Math.floor(seconds/60),s=seconds%60;$('timer').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;$('timer').classList.toggle('urgent',seconds<=300)}
+function start(){if(submitted)return; $('welcome').classList.add('hidden');$('results').classList.add('hidden');$('exam').style.display='block';window.scrollTo(0,0);buildNav();render();formatTime();interval=setInterval(()=>{seconds--;formatTime();if(seconds<=0)finish(true)},1000)}
+function finish(auto=false){if(submitted)return;if(!auto&&!confirm('Kumpulkan ujian sekarang? Jawaban tidak dapat diubah setelah dikumpulkan.'))return;submitted=true;clearInterval(interval);$('exam').style.display='none';$('results').classList.remove('hidden');let tfCorrect=questions.slice(0,30).reduce((n,q,i)=>n+(answers[i]===q.a?1:0),0),mcCorrect=questions.slice(30).reduce((n,q,i)=>n+(answers[i+30]===q.a?1:0),0),points=tfCorrect*1.5+mcCorrect*2,percent=points/105*100,name=$('studentName').value.trim();$('score').textContent=`${points.toFixed(1).replace(/\.0$/,'')}/105`;$('resultTitle').textContent=name?`Hasil ujian · ${name}`:'Hasil ujian';$('resultSub').textContent=`${auto?'Waktu habis dan ujian terkumpul otomatis.':'Ujian berhasil dikumpulkan.'} Benar/salah: ${tfCorrect}/30 · Pilihan ganda: ${mcCorrect}/30 · Nilai ${percent.toFixed(1)}/100. Skor ini hanya ada di perangkatmu.`;filterWrong=false;buildReview();window.scrollTo({top:0,behavior:'smooth'})}
+function buildReview(){let list=$('reviewList');list.replaceChildren();questions.forEach((q,i)=>{let ok=answers[i]===q.a;if(filterWrong&&ok)return;let box=document.createElement('article');box.className='review';let title=document.createElement('h3');title.textContent=`${i+1}. ${q.t}`;let badge=document.createElement('span');badge.className='badge '+(ok?'ok':'no');badge.textContent=answers[i]===null?'Belum dijawab':ok?'Benar':'Perlu ditinjau';let your=document.createElement('p');your.className='answer';your.textContent='Jawabanmu: '+(answers[i]??'Belum dijawab');let key=document.createElement('p');key.className='answer';let correctText=i<30?q.a:(q.a+'. '+q.o[q.a.charCodeAt(0)-65]);key.textContent='Kunci jawaban: '+correctText;let explanation=document.createElement('div');explanation.className='explain';explanation.textContent='Pembahasan: '+q.e+' Sumber materi: Pertemuan '+q.m+' (Pekan '+q.m+'), materi '+({9:'Kemagnetan',10:'Gelombang Elektromagnetik',11:'Mekanika Kuantum',12:'Atom dan Molekul',13:'Teori Relativitas',14:'Bumi dan Antariksa'}[q.m])+'.';box.append(title,badge,your,key,explanation);list.append(box)})}
+$('startBtn').addEventListener('click',start);$('prevBtn').addEventListener('click',()=>showQuestion(Math.max(0,index-1)));$('nextBtn').addEventListener('click',()=>showQuestion(index===59?0:index+1));$('submitBtn').addEventListener('click',()=>finish(false));$('allBtn').addEventListener('click',()=>{filterWrong=false;buildReview()});$('wrongBtn').addEventListener('click',()=>{filterWrong=true;buildReview()});$('restartBtn').addEventListener('click',()=>{if(confirm('Mulai ulang? Jawaban dan hasil ujian ini akan dihapus.')){answers=Array(60).fill(null);index=0;seconds=5400;submitted=false;clearInterval(interval);$('welcome').classList.remove('hidden');$('results').classList.add('hidden');$('exam').style.display='none';window.scrollTo(0,0)}});
+</script></body></html>
+
